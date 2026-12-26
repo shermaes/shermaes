@@ -26,18 +26,11 @@ learning how systems work behind the scenes.
 | 🏗️ Software Architecture | Distributed systems & scalable solutions |
 | 🎨 Creative Technology | Digital art & immersive experiences |
 
-## ✦ My developer toolkit
+## ✦ My Developer Toolkit
 
-![Go](https://img.shields.io/badge/Go-242438?style=for-the-badge&logo=go)
-![Java](https://img.shields.io/badge/Java-242438?style=for-the-badge&logo=openjdk)
-![Python](https://img.shields.io/badge/Python-242438?style=for-the-badge&logo=python)
-![Quarkus](https://img.shields.io/badge/Quarkus-242438?style=for-the-badge&logo=quarkus)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-242438?style=for-the-badge&logo=springboot)
-![MongoDB](https://img.shields.io/badge/MongoDB-242438?style=for-the-badge&logo=mongodb)
-![MySQL](https://img.shields.io/badge/MySQL-242438?style=for-the-badge&logo=mysql)
-![Git](https://img.shields.io/badge/Git-242438?style=for-the-badge&logo=git)
-![Unity](https://img.shields.io/badge/Unity-242438?style=for-the-badge&logo=unity)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-242438?style=for-the-badge&logo=unrealengine)
+<p align="center">
+  <img src="./tech-stack.png" alt="Go, Java, Python, C#, Kotlin, Quarkus, Spring Boot, MongoDB, MySQL, Git, Unity and Unreal Engine" width="100%"/>
+</p>
 
 ## ✦ My creative corner
 
