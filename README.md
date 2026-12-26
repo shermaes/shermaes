@@ -2,6 +2,10 @@
 <h1 align="center">Hi there, I'm Sher! ♡</h1>
 
 <p align="center">
+  <img src="./banner.png" alt="Little Developer Room" width="100%"/>
+</p>
+
+<p align="center">
   Software Engineer · Curious Mind · Creative Developer
 </p>
 
