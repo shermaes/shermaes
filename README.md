@@ -32,6 +32,12 @@ learning how systems work behind the scenes.
   <img src="./tech-stack.png" alt="Go, Java, Python, C#, Kotlin, Quarkus, Spring Boot, MongoDB, MySQL, Git, Unity and Unreal Engine" width="100%"/>
 </p>
 
+## ✦ GitHub Activity
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub Stats"/>
+</p>
+
 ## ✦ My creative corner
 
 A little space for experiments, side projects, cozy games
