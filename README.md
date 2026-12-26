@@ -38,6 +38,12 @@ learning how systems work behind the scenes.
   <img src="./profile/stats.svg" alt="GitHub Stats"/>
 </p>
 
+## ✦ My Coding Journey
+
+<p align="center">
+  <img src="./profile/snake.svg" alt="Contribution Snake" width="100%"/>
+</p>
+
 ## ✦ My creative corner
 
 A little space for experiments, side projects, cozy games
