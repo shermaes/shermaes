@@ -27,8 +27,6 @@ learning how systems work behind the scenes.
 ![Go](https://img.shields.io/badge/Go-242438?style=for-the-badge&logo=go)
 ![Java](https://img.shields.io/badge/Java-242438?style=for-the-badge&logo=openjdk)
 ![Python](https://img.shields.io/badge/Python-242438?style=for-the-badge&logo=python)
-![TypeScript](https://img.shields.io/badge/TypeScript-242438?style=for-the-badge&logo=typescript)
-![JavaScript](https://img.shields.io/badge/JavaScript-242438?style=for-the-badge&logo=javascript)
 ![Quarkus](https://img.shields.io/badge/Quarkus-242438?style=for-the-badge&logo=quarkus)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-242438?style=for-the-badge&logo=springboot)
 ![MongoDB](https://img.shields.io/badge/MongoDB-242438?style=for-the-badge&logo=mongodb)
